@@ -140,8 +140,6 @@ After a dependency change, regenerate the third-party notices with `sh scripts/n
 
 Copyright (C) 2026 tomRumi.
 
-harness-memory is free software under the GNU Affero General Public License, version 3 ([LICENSE](LICENSE)). Earlier
-versions were published under Apache-2.0 and remain available under it.
-
+harness-memory is free software under the GNU Affero General Public License, version 3 ([LICENSE](LICENSE)).
 The binary includes third-party code under BSD, MIT and Apache-2.0 licences; [NOTICE](NOTICE) lists each module and
 carries its licence text. The `git` program is called as a separate command and is not part of the binary.
